@@ -18,6 +18,10 @@ const buttonVariants = cva(
           "bg-secondary text-secondary-foreground hover:bg-secondary/80",
         ghost: "hover:bg-accent hover:text-accent-foreground",
         link: "text-primary underline-offset-4 hover:underline",
+        emergency: "bg-emergency text-emergency-foreground hover:bg-emergency/90 shadow-lg hover:shadow-xl transition-all duration-300",
+        service: "bg-service text-service-foreground hover:bg-service/90 shadow-lg hover:shadow-xl transition-all duration-300",
+        hero: "bg-gradient-to-r from-primary to-secondary text-primary-foreground hover:scale-105 transition-all duration-300 shadow-xl",
+        sos: "bg-emergency text-emergency-foreground hover:bg-emergency/90 animate-pulse border-2 border-emergency-foreground/20",
       },
       size: {
         default: "h-10 px-4 py-2",

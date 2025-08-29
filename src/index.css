@@ -9,32 +9,54 @@ All colors MUST be HSL.
 @layer base {
   :root {
     --background: 0 0% 100%;
-    --foreground: 222.2 84% 4.9%;
+    --foreground: 213 31% 16%;
 
     --card: 0 0% 100%;
-    --card-foreground: 222.2 84% 4.9%;
+    --card-foreground: 213 31% 16%;
 
     --popover: 0 0% 100%;
-    --popover-foreground: 222.2 84% 4.9%;
+    --popover-foreground: 213 31% 16%;
 
-    --primary: 222.2 47.4% 11.2%;
-    --primary-foreground: 210 40% 98%;
+    --primary: 0 72% 51%;
+    --primary-foreground: 0 0% 98%;
 
-    --secondary: 210 40% 96.1%;
-    --secondary-foreground: 222.2 47.4% 11.2%;
+    --secondary: 213 84% 58%;
+    --secondary-foreground: 0 0% 98%;
 
     --muted: 210 40% 96.1%;
     --muted-foreground: 215.4 16.3% 46.9%;
 
-    --accent: 210 40% 96.1%;
-    --accent-foreground: 222.2 47.4% 11.2%;
+    --accent: 45 96% 59%;
+    --accent-foreground: 213 31% 16%;
 
     --destructive: 0 84.2% 60.2%;
     --destructive-foreground: 210 40% 98%;
 
+    --success: 142 76% 36%;
+    --success-foreground: 0 0% 98%;
+
+    --warning: 38 92% 50%;
+    --warning-foreground: 213 31% 16%;
+
     --border: 214.3 31.8% 91.4%;
     --input: 214.3 31.8% 91.4%;
-    --ring: 222.2 84% 4.9%;
+    --ring: 0 72% 51%;
+
+    /* Emergency & Service Colors */
+    --emergency: 0 84% 50%;
+    --emergency-foreground: 0 0% 98%;
+    
+    --service: 213 84% 58%;
+    --service-foreground: 0 0% 98%;
+
+    /* Gradients */
+    --gradient-emergency: linear-gradient(135deg, hsl(0 84% 50%), hsl(0 72% 51%));
+    --gradient-service: linear-gradient(135deg, hsl(213 84% 58%), hsl(213 76% 48%));
+    --gradient-hero: linear-gradient(135deg, hsl(0 72% 51%), hsl(213 84% 58%));
+    
+    /* Shadows */
+    --shadow-emergency: 0 10px 30px -10px hsl(0 84% 50% / 0.3);
+    --shadow-service: 0 10px 30px -10px hsl(213 84% 58% / 0.3);
 
     --radius: 0.5rem;
 
