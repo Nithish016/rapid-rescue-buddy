@@ -2,9 +2,6 @@
 
 On-demand roadside and emergency vehicle assistance platform built with **React**, **TypeScript**, **Tailwind CSS / shadcn-ui**, and **Vercel Serverless Functions** with **HS256 JWT authentication**.
 
-**Author:** Gubba Nithish  
-**Repository:** [https://github.com/Nithish016/rapid-rescue-buddy](https://github.com/Nithish016/rapid-rescue-buddy)
-
 ## Key Features
 
 - **Customer Login & Registration (`/login/customer`)**
@@ -164,6 +161,6 @@ vercel --prod
 └── vite.config.ts
 ```
 
-## Author
+## Dveloped by
 
-- **Gubba Nithish** — [GitHub (@Nithish016)](https://github.com/Nithish016)
+- **Gubba Nithish**
