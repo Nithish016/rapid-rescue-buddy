@@ -1,5 +1,5 @@
 import { createHmac, randomBytes, scryptSync, timingSafeEqual } from 'node:crypto';
-import type { JwtPayload, PublicUser } from './types';
+import type { JwtPayload, PublicUser } from './types.js';
 
 const DEV_FALLBACK_SECRET = 'rapid-rescue-dev-jwt-secret-set-JWT_SECRET-in-vercel';
 

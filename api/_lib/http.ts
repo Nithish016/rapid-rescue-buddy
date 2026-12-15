@@ -1,6 +1,6 @@
 import type { IncomingMessage, ServerResponse } from 'node:http';
-import { verifyJwt } from './jwt';
-import type { JwtPayload } from './types';
+import { verifyJwt } from './jwt.js';
+import type { JwtPayload } from './types.js';
 
 export interface ApiRequest extends IncomingMessage {
   body?: unknown;

@@ -1,6 +1,6 @@
-import { hashPassword, signCookiePayload, verifyCookiePayload } from './jwt';
-import { appendSetCookie, parseCookies, type ApiRequest, type ApiResponse } from './http';
-import type { PublicUser, ServiceRequest, StoredUser, SupportTicket } from './types';
+import { hashPassword, signCookiePayload, verifyCookiePayload } from './jwt.js';
+import { appendSetCookie, parseCookies, type ApiRequest, type ApiResponse } from './http.js';
+import type { PublicUser, ServiceRequest, StoredUser, SupportTicket } from './types.js';
 
 const COOKIE_USERS = 'rr_custom_users';
 const COOKIE_REQUESTS = 'rr_custom_requests';

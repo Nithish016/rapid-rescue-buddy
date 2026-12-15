@@ -5,10 +5,10 @@ import {
   sendJson,
   type ApiRequest,
   type ApiResponse,
-} from '../_lib/http';
-import { hashPassword, signJwt } from '../_lib/jwt';
-import { findUserByEmail, saveNewUser, toPublicUser } from '../_lib/store';
-import type { StoredUser, UserRole } from '../_lib/types';
+} from '../_lib/http.js';
+import { hashPassword, signJwt } from '../_lib/jwt.js';
+import { findUserByEmail, saveNewUser, toPublicUser } from '../_lib/store.js';
+import type { StoredUser, UserRole } from '../_lib/types.js';
 
 interface RegisterBody {
   name?: string;

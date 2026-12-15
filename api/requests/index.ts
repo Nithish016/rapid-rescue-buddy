@@ -6,9 +6,9 @@ import {
   sendJson,
   type ApiRequest,
   type ApiResponse,
-} from '../_lib/http';
-import { findUserById, getAllRequests, upsertRequest } from '../_lib/store';
-import type { ServiceRequest, ServiceRequestStatus } from '../_lib/types';
+} from '../_lib/http.js';
+import { findUserById, getAllRequests, upsertRequest } from '../_lib/store.js';
+import type { ServiceRequest, ServiceRequestStatus } from '../_lib/types.js';
 
 const SERVICE_CATALOG: Record<string, { name: string; price: string }> = {
   fuel: { name: 'Fuel Delivery', price: '₹150' },

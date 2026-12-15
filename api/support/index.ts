@@ -6,9 +6,9 @@ import {
   sendJson,
   type ApiRequest,
   type ApiResponse,
-} from '../_lib/http';
-import { findUserById, getAllTickets, upsertTicket } from '../_lib/store';
-import type { SupportTicket, SupportTicketStatus } from '../_lib/types';
+} from '../_lib/http.js';
+import { findUserById, getAllTickets, upsertTicket } from '../_lib/store.js';
+import type { SupportTicket, SupportTicketStatus } from '../_lib/types.js';
 
 interface CreateTicketBody {
   name?: string;

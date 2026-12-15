@@ -1,5 +1,5 @@
-import { handlePreflightAndMethod, requireAuth, sendJson, type ApiRequest, type ApiResponse } from '../_lib/http';
-import { findUserById, toPublicUser } from '../_lib/store';
+import { handlePreflightAndMethod, requireAuth, sendJson, type ApiRequest, type ApiResponse } from '../_lib/http.js';
+import { findUserById, toPublicUser } from '../_lib/store.js';
 
 export default async function handler(req: ApiRequest, res: ApiResponse) {
   if (!handlePreflightAndMethod(req, res, ['GET'])) return;
